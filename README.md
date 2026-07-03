@@ -2,7 +2,7 @@
 
 Acest proiect implementează un robot mobil autonom capabil să detecteze obstacole folosind un senzor LiDAR Scanse Sweep și să controleze deplasarea prin intermediul unei plăci Arduino Nano. Raspberry Pi rulează programul principal în Python, prelucrează datele LiDAR și trimite comenzi seriale către Arduino. Arduino controlează driverul de motoare L298N și execută comenzile de mișcare: înainte, stânga, dreapta și stop.
 
-Proiectul se găsește pe următorul [link][linkurl].
+Proiectul se găsește pe următorul [link][https://github.com/bianca-floriana/Robot_Mobil_Autonom_Diploma].
 
 ## 1. Componente hardware utilizate
 
