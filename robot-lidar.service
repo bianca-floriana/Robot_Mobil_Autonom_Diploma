@@ -1,0 +1,22 @@
+[Unit]
+Description=Robot LiDAR autonomous start
+After=multi-user.target
+StartLimitIntervalSec=300
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=bianca
+WorkingDirectory=/home/bianca/masinuta
+ExecStart=/bin/bash /home/bianca/masinuta/start_robot.sh
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=5
+KillSignal=SIGINT
+StandardOutput=journal
+StandardError=journal
+Environment=PYTHONUNBUFFERED=1
+Environment=HOME=/home/bianca
+
+[Install]
+WantedBy=multi-user.target
